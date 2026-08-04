@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+    url: https://author-p165754-e365157-cmstg.adobeaemcloud.com/franklin.delivery/shraddhasingh683/submissionedscw/main
+    type: "markup"
+    suffix: ".html"
