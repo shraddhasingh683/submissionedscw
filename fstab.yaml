@@ -1,5 +1,9 @@
 mountpoints:
   /:
+<<<<<<< HEAD
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
+=======
+    url: https://author-p165754-e365157-cmstg.adobeaemcloud.com/franklin.delivery/shraddhasingh683/submissionedscw/main
+>>>>>>> 0e00816 (adding fstab.yaml)
     type: "markup"
     suffix: ".html"
